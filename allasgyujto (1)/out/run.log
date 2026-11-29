@@ -1,2 +1,2 @@
-{"summary": {"ok": 149, "empty": 106, "fail": 31}, "jobs": 2073, "new": 92, "disappeared": 92, "matches": 67}
-{"companies": 188, "days": 42, "top": [["Wizz Air", 0.982], ["Diageo", 0.925], ["Opella", 0.917], ["Yettel", 0.898], ["DEPT", 0.895]]}
+{"summary": {"ok": 155, "empty": 103, "fail": 28}, "jobs": 2120, "new": 89, "disappeared": 42, "matches": 74}
+{"companies": 188, "days": 43, "top": [["Wizz Air", 0.981], ["Opella", 0.931], ["Diageo", 0.923], ["Yettel", 0.894], ["DEPT", 0.891]]}
