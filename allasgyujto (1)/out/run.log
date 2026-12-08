@@ -1,2 +1,2 @@
-{"summary": {"ok": 154, "empty": 102, "fail": 30}, "jobs": 2026, "new": 144, "disappeared": 133, "matches": 66}
-{"companies": 188, "days": 50, "top": [["Wizz Air", 0.97], ["Bayer", 0.949], ["Emarsys (SAP)", 0.942], ["Opella", 0.934], ["Diageo", 0.927]]}
+{"summary": {"ok": 156, "empty": 100, "fail": 30}, "jobs": 2015, "new": 154, "disappeared": 132, "matches": 65}
+{"companies": 188, "days": 51, "top": [["Wizz Air", 0.967], ["Bayer", 0.966], ["Emarsys (SAP)", 0.94], ["Opella", 0.934], ["Diageo", 0.928]]}
