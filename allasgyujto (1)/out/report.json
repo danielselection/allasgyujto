@@ -1,9 +1,9 @@
 {
- "generatedAt": "2026-12-27T11:03:37+00:00",
+ "generatedAt": "2026-12-28T12:44:58+00:00",
  "summary": {
-  "ok": 145,
-  "empty": 107,
-  "fail": 34
+  "ok": 144,
+  "empty": 109,
+  "fail": 33
  },
  "companies": [
   {
@@ -15,7 +15,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 13,
-   "secs": 18.2
+   "secs": 16.9
   },
   {
    "company": "ABB",
@@ -37,7 +37,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.2
+   "secs": 8.3
   },
   {
    "company": "Accenture",
@@ -57,7 +57,7 @@
    "error": "",
    "method": "smartrecruiters",
    "requests": 12,
-   "secs": 9.7
+   "secs": 12.6
   },
   {
    "company": "AImotive",
@@ -68,7 +68,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.5
+   "secs": 1.4
   },
   {
    "company": "Aldi",
@@ -79,7 +79,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.1
+   "secs": 2.0
   },
   {
    "company": "Alfa Vienna Insurance Group",
@@ -101,7 +101,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.2
+   "secs": 9.0
   },
   {
    "company": "Allianz Hungária",
@@ -112,7 +112,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.0
+   "secs": 6.9
   },
   {
    "company": "Allianz Technology",
@@ -123,7 +123,7 @@
    "error": "",
    "method": "phenom",
    "requests": 12,
-   "secs": 15.4
+   "secs": 15.3
   },
   {
    "company": "ALTEO",
@@ -134,7 +134,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.1
+   "secs": 9.2
   },
   {
    "company": "Alza",
@@ -156,7 +156,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 14.0
+   "secs": 13.6
   },
   {
    "company": "Árukereső (Heureka Group)",
@@ -187,7 +187,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.7
+   "secs": 8.3
   },
   {
    "company": "Audi Hungaria",
@@ -198,7 +198,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.8
+   "secs": 9.3
   },
   {
    "company": "Avis Budget Group Budapest",
@@ -209,7 +209,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.7
+   "secs": 1.3
   },
   {
    "company": "Ayvens",
@@ -240,18 +240,18 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.6
+   "secs": 7.3
   },
   {
    "company": "Bayer",
    "slug": "bayer",
    "ats": "phenom",
    "status": "ok",
-   "count": 10,
+   "count": 9,
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 99.5
+   "secs": 97.6
   },
   {
    "company": "Béres Gyógyszergyár",
@@ -262,7 +262,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.7
+   "secs": 7.6
   },
   {
    "company": "Betsson Group",
@@ -273,7 +273,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.0
+   "secs": 7.1
   },
   {
    "company": "Biggeorge",
@@ -295,7 +295,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.0
+   "secs": 7.1
   },
   {
    "company": "BKK",
@@ -306,7 +306,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 10.4
+   "secs": 10.2
   },
   {
    "company": "BKV",
@@ -317,7 +317,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.6
+   "secs": 2.0
   },
   {
    "company": "Black Cell",
@@ -339,7 +339,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.2
+   "secs": 1.5
   },
   {
    "company": "Bluebird International",
@@ -350,7 +350,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 19.1
+   "secs": 11.4
   },
   {
    "company": "BMW Group Hungary",
@@ -361,7 +361,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.7
+   "secs": 7.7
   },
   {
    "company": "Boehringer Ingelheim",
@@ -372,7 +372,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.7
+   "secs": 12.6
   },
   {
    "company": "Bolt",
@@ -383,7 +383,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.7
+   "secs": 1.6
   },
   {
    "company": "Bonafarm",
@@ -394,7 +394,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 13,
-   "secs": 14.7
+   "secs": 13.8
   },
   {
    "company": "Borsodi Sörgyár (Molson Coors)",
@@ -405,7 +405,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.5
+   "secs": 12.2
   },
   {
    "company": "Bosch",
@@ -416,7 +416,7 @@
    "error": "",
    "method": "smartrecruiters",
    "requests": 12,
-   "secs": 10.6
+   "secs": 15.7
   },
   {
    "company": "Boston Consulting Group",
@@ -427,7 +427,7 @@
    "error": "",
    "method": "phenom",
    "requests": 12,
-   "secs": 11.7
+   "secs": 12.5
   },
   {
    "company": "BP Business Service Centre Budapest",
@@ -447,7 +447,7 @@
    "error": "",
    "method": "html",
    "requests": 12,
-   "secs": 11.9
+   "secs": 15.0
   },
   {
    "company": "Budapest Airport",
@@ -458,7 +458,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.1
+   "secs": 10.3
   },
   {
    "company": "Budapest Gyógyfürdői és Hévizei",
@@ -469,7 +469,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.5
+   "secs": 8.4
   },
   {
    "company": "Budapesti Corvinus Egyetem",
@@ -480,7 +480,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.4
+   "secs": 8.7
   },
   {
    "company": "Budapesti Gazdasági Egyetem",
@@ -491,7 +491,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.4
+   "secs": 8.1
   },
   {
    "company": "Budapesti Közlekedési Zrt. (BKV)",
@@ -502,7 +502,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.1
+   "secs": 2.0
   },
   {
    "company": "Budapesti Metropolitan Egyetem",
@@ -513,7 +513,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 10.7
+   "secs": 8.2
   },
   {
    "company": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
@@ -524,7 +524,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.7
+   "secs": 1.6
   },
   {
    "company": "Bunge",
@@ -535,7 +535,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.6
+   "secs": 11.9
   },
   {
    "company": "Café Communications",
@@ -546,7 +546,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.5
+   "secs": 1.8
   },
   {
    "company": "Canon",
@@ -568,7 +568,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 109.2
+   "secs": 136.1
   },
   {
    "company": "Carlsberg",
@@ -579,16 +579,18 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 13.5
+   "secs": 13.6
   },
   {
    "company": "CBA",
    "slug": "cba",
    "ats": "html",
-   "status": "fail",
+   "status": "empty",
    "count": 0,
-   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://cba.hu/karrier\", waiting until \"domcontentloaded\"\n",
-   "method": "render"
+   "error": "",
+   "method": "render",
+   "requests": 1,
+   "secs": 10.8
   },
   {
    "company": "CIB Bank",
@@ -599,7 +601,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 13.0
+   "secs": 12.2
   },
   {
    "company": "CIG Pannónia",
@@ -621,7 +623,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.1
+   "secs": 1.4
   },
   {
    "company": "Coca-Cola Company Budapest",
@@ -641,7 +643,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 122.2
+   "secs": 117.0
   },
   {
    "company": "Cognizant",
@@ -652,7 +654,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.8
+   "secs": 7.0
   },
   {
    "company": "Colgate-Palmolive",
@@ -663,7 +665,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 108.3
+   "secs": 95.0
   },
   {
    "company": "Commsignia",
@@ -685,7 +687,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.1
+   "secs": 7.9
   },
   {
    "company": "Cordia",
@@ -696,7 +698,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.1
+   "secs": 9.3
   },
   {
    "company": "Craft",
@@ -707,7 +709,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.4
+   "secs": 7.5
   },
   {
    "company": "Danone",
@@ -718,7 +720,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.4
+   "secs": 2.6
   },
   {
    "company": "Danubius Hotels",
@@ -729,7 +731,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.2
+   "secs": 1.9
   },
   {
    "company": "Decathlon",
@@ -740,7 +742,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 11.3
+   "secs": 17.0
   },
   {
    "company": "Deichmann",
@@ -751,7 +753,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.7
+   "secs": 9.5
   },
   {
    "company": "Dél-pesti Centrumkórház – Országos Hematológiai és Infektológiai Intézet",
@@ -762,7 +764,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.9
+   "secs": 3.6
   },
   {
    "company": "Dell Technologies",
@@ -773,7 +775,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.5
+   "secs": 7.4
   },
   {
    "company": "Deloitte",
@@ -784,7 +786,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 3.0
+   "secs": 2.8
   },
   {
    "company": "Dentsu",
@@ -815,7 +817,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.0
+   "secs": 7.6
   },
   {
    "company": "DHL",
@@ -826,7 +828,7 @@
    "error": "",
    "method": "phenom",
    "requests": 360,
-   "secs": 331.5
+   "secs": 330.9
   },
   {
    "company": "Diageo",
@@ -846,7 +848,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.8
+   "secs": 7.9
   },
   {
    "company": "Digitális Magyarország Ügynökség",
@@ -857,7 +859,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 17.2
+   "secs": 8.4
   },
   {
    "company": "Diligent Budapest",
@@ -888,7 +890,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.2
+   "secs": 8.0
   },
   {
    "company": "Dometic",
@@ -899,7 +901,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.0
+   "secs": 6.8
   },
   {
    "company": "Dreher",
@@ -910,7 +912,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 98.1
+   "secs": 120.5
   },
   {
    "company": "E.ON Hungária",
@@ -921,7 +923,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.4
+   "secs": 1.2
   },
   {
    "company": "Egis",
@@ -932,7 +934,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 14,
-   "secs": 19.2
+   "secs": 18.5
   },
   {
    "company": "Egon Zehnder",
@@ -954,7 +956,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.3
+   "secs": 8.0
   },
   {
    "company": "Eli Lilly",
@@ -965,7 +967,7 @@
    "error": "",
    "method": "phenom",
    "requests": 12,
-   "secs": 11.5
+   "secs": 12.0
   },
   {
    "company": "eMAG",
@@ -976,18 +978,18 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.7
+   "secs": 6.8
   },
   {
    "company": "Emarsys (SAP)",
    "slug": "emarsys",
    "ats": "successfactors",
    "status": "ok",
-   "count": 11,
+   "count": 12,
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 81.4
+   "secs": 80.2
   },
   {
    "company": "ENGIE Hungária",
@@ -1007,7 +1009,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.0
+   "secs": 7.8
   },
   {
    "company": "EPAM Systems",
@@ -1018,18 +1020,18 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.9
+   "secs": 7.3
   },
   {
    "company": "Ericsson",
    "slug": "ericsson",
    "ats": "html",
    "status": "ok",
-   "count": 11,
+   "count": 10,
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.1
+   "secs": 7.7
   },
   {
    "company": "Erste Bank",
@@ -1040,7 +1042,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.7
+   "secs": 9.2
   },
   {
    "company": "Essity",
@@ -1060,7 +1062,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.3
+   "secs": 8.9
   },
   {
    "company": "Euronics",
@@ -1071,7 +1073,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.7
+   "secs": 8.2
   },
   {
    "company": "Evosoft (Siemens)",
@@ -1082,7 +1084,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.6
+   "secs": 3.0
   },
   {
    "company": "Magyar Export-Import Bank (Eximbank)",
@@ -1093,7 +1095,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 13.8
+   "secs": 13.5
   },
   {
    "company": "ExxonMobil Budapest",
@@ -1104,7 +1106,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 11.6
+   "secs": 10.7
   },
   {
    "company": "EY",
@@ -1115,7 +1117,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 16.6
+   "secs": 15.2
   },
   {
    "company": "Ferrero",
@@ -1126,18 +1128,18 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.1
+   "secs": 7.8
   },
   {
    "company": "foodora",
    "slug": "foodora",
    "ats": "html",
-   "status": "empty",
-   "count": 0,
+   "status": "ok",
+   "count": 1,
    "error": "",
-   "method": "render",
+   "method": "html",
    "requests": 1,
-   "secs": 7.3
+   "secs": 1.4
   },
   {
    "company": "Formlabs Budapest",
@@ -1148,7 +1150,7 @@
    "error": "",
    "method": "greenhouse",
    "requests": 1,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "company": "Főtáv",
@@ -1159,7 +1161,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.5
+   "secs": 8.9
   },
   {
    "company": "Budapest Főváros Önkormányzata",
@@ -1170,7 +1172,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.7
+   "secs": 8.6
   },
   {
    "company": "Fővárosi Csatornázási Művek",
@@ -1181,7 +1183,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.4
+   "secs": 2.2
   },
   {
    "company": "Fővárosi Vízművek",
@@ -1192,7 +1194,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.7
+   "secs": 8.5
   },
   {
    "company": "Foxpost",
@@ -1212,7 +1214,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.6
+   "secs": 8.2
   },
   {
    "company": "FrieslandCampina",
@@ -1223,7 +1225,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 99.1
+   "secs": 142.8
   },
   {
    "company": "Futureal",
@@ -1234,7 +1236,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.5
+   "secs": 7.7
   },
   {
    "company": "Gazdasági Versenyhivatal",
@@ -1245,7 +1247,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 10.9
+   "secs": 10.5
   },
   {
    "company": "GE HealthCare",
@@ -1256,7 +1258,7 @@
    "error": "",
    "method": "phenom",
    "requests": 360,
-   "secs": 297.0
+   "secs": 297.5
   },
   {
    "company": "Generali Biztosító",
@@ -1267,7 +1269,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 11.3
+   "secs": 26.8
   },
   {
    "company": "GoTo (LogMeIn)",
@@ -1287,18 +1289,18 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.1
+   "secs": 8.2
   },
   {
    "company": "Groupama Biztosító",
    "slug": "groupama-biztosito",
    "ats": "render",
    "status": "ok",
-   "count": 12,
+   "count": 11,
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.8
+   "secs": 8.6
   },
   {
    "company": "GSK",
@@ -1309,7 +1311,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 7.9
+   "secs": 7.4
   },
   {
    "company": "GYSEV",
@@ -1320,7 +1322,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.2
+   "secs": 8.5
   },
   {
    "company": "H&M",
@@ -1331,7 +1333,7 @@
    "error": "",
    "method": "smartrecruiters",
    "requests": 12,
-   "secs": 9.8
+   "secs": 15.7
   },
   {
    "company": "Heim Pál Országos Gyermekgyógyászati Intézet",
@@ -1353,7 +1355,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.4
+   "secs": 13.3
   },
   {
    "company": "HELL Energy",
@@ -1364,7 +1366,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.7
+   "secs": 8.0
   },
   {
    "company": "Henkel",
@@ -1375,7 +1377,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.6
+   "secs": 7.4
   },
   {
    "company": "HEPA Magyar Exportfejlesztési Ügynökség",
@@ -1386,7 +1388,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.4
+   "secs": 9.2
   },
   {
    "company": "Hiflylabs",
@@ -1397,7 +1399,7 @@
    "error": "",
    "method": "smartrecruiters",
    "requests": 12,
-   "secs": 9.9
+   "secs": 17.3
   },
   {
    "company": "Hilti",
@@ -1408,7 +1410,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.1
+   "secs": 1.5
   },
   {
    "company": "HP",
@@ -1419,7 +1421,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.7
+   "secs": 7.8
   },
   {
    "company": "Hungaroring Sport",
@@ -1430,7 +1432,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 6.7
+   "secs": 4.3
   },
   {
    "company": "IBM",
@@ -1441,7 +1443,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.9
+   "secs": 7.5
   },
   {
    "company": "IKEA",
@@ -1452,7 +1454,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.0
+   "secs": 1.1
   },
   {
    "company": "ingatlan.com",
@@ -1463,7 +1465,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.7
+   "secs": 2.3
   },
   {
    "company": "Invia",
@@ -1474,7 +1476,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.4
+   "secs": 6.5
   },
   {
    "company": "Iparművészeti Múzeum",
@@ -1485,7 +1487,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.7
+   "secs": 8.2
   },
   {
    "company": "iStyle",
@@ -1507,7 +1509,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.3
+   "secs": 1.2
   },
   {
    "company": "Janus Henderson Investors",
@@ -1518,7 +1520,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 10.9
+   "secs": 10.7
   },
   {
    "company": "Jófogás (Adevinta)",
@@ -1529,7 +1531,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.7
+   "secs": 6.8
   },
   {
    "company": "Johnson & Johnson",
@@ -1549,7 +1551,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 100.0
+   "secs": 97.4
   },
   {
    "company": "JYSK",
@@ -1560,7 +1562,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.3
+   "secs": 8.0
   },
   {
    "company": "K&H Bank",
@@ -1571,7 +1573,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.7
+   "secs": 8.4
   },
   {
    "company": "Kardex",
@@ -1591,7 +1593,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.9
+   "secs": 12.2
   },
   {
    "company": "Közbeszerzési Hatóság",
@@ -1602,7 +1604,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.2
+   "secs": 7.9
   },
   {
    "company": "Közép-európai Egyetem (CEU)",
@@ -1613,7 +1615,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 14.1
+   "secs": 13.7
   },
   {
    "company": "KPMG",
@@ -1624,7 +1626,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.1
+   "secs": 8.8
   },
   {
    "company": "Krka",
@@ -1635,7 +1637,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.1
+   "secs": 8.4
   },
   {
    "company": "L'Oréal Magyarország",
@@ -1646,7 +1648,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.2
+   "secs": 8.5
   },
   {
    "company": "Lechner Tudásközpont",
@@ -1657,7 +1659,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 12.5
+   "secs": 11.7
   },
   {
    "company": "LEGO",
@@ -1677,18 +1679,18 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 10.7
+   "secs": 8.1
   },
   {
    "company": "LG Electronics",
    "slug": "lg-electronics",
    "ats": "successfactors",
    "status": "ok",
-   "count": 61,
+   "count": 62,
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 98.9
+   "secs": 99.8
   },
   {
    "company": "Libri",
@@ -1699,7 +1701,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.3
+   "secs": 8.4
   },
   {
    "company": "Lidl",
@@ -1710,18 +1712,18 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.9
+   "secs": 8.6
   },
   {
    "company": "LPP (Reserved)",
    "slug": "lpp",
    "ats": "render",
    "status": "ok",
-   "count": 30,
+   "count": 29,
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.9
+   "secs": 8.5
   },
   {
    "company": "Magnet Bank",
@@ -1732,7 +1734,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 10.1
+   "secs": 9.5
   },
   {
    "company": "Magyar Állami Operaház",
@@ -1743,7 +1745,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.7
+   "secs": 7.5
   },
   {
    "company": "Magyar Államkincstár",
@@ -1754,7 +1756,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.8
+   "secs": 3.0
   },
   {
    "company": "Magyar Közút",
@@ -1765,7 +1767,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 11.2
+   "secs": 12.2
   },
   {
    "company": "Magyar Nemzeti Bank",
@@ -1776,7 +1778,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.3
+   "secs": 1.7
   },
   {
    "company": "Magyar Nemzeti Múzeum",
@@ -1787,7 +1789,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.6
+   "secs": 6.5
   },
   {
    "company": "Magyar Posta",
@@ -1809,7 +1811,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.9
+   "secs": 2.0
   },
   {
    "company": "Magyar Telekom",
@@ -1820,7 +1822,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.3
+   "secs": 8.2
   },
   {
    "company": "Magyar Természettudományi Múzeum",
@@ -1831,7 +1833,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.2
+   "secs": 7.9
   },
   {
    "company": "Magyar Turisztikai Ügynökség",
@@ -1842,7 +1844,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.9
+   "secs": 8.9
   },
   {
    "company": "Market Építő",
@@ -1862,7 +1864,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 7.9
+   "secs": 7.7
   },
   {
    "company": "Master Good",
@@ -1873,7 +1875,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.4
+   "secs": 7.5
   },
   {
    "company": "Mastercard Budapest",
@@ -1884,7 +1886,7 @@
    "error": "",
    "method": "phenom",
    "requests": 12,
-   "secs": 13.0
+   "secs": 12.0
   },
   {
    "company": "MÁV Csoport",
@@ -1906,7 +1908,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.4
+   "secs": 8.9
   },
   {
    "company": "McCann Budapest",
@@ -1928,7 +1930,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.5
+   "secs": 6.4
   },
   {
    "company": "McKinsey Budapest",
@@ -1948,7 +1950,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 14.6
+   "secs": 13.6
   },
   {
    "company": "Mediaworks",
@@ -1959,7 +1961,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.5
+   "secs": 7.8
   },
   {
    "company": "Medicover",
@@ -1970,7 +1972,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.2
+   "secs": 7.8
   },
   {
    "company": "Mercedes-Benz Hungary",
@@ -1981,7 +1983,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.6
+   "secs": 9.7
   },
   {
    "company": "MET Group",
@@ -1992,7 +1994,7 @@
    "error": "",
    "method": "smartrecruiters",
    "requests": 12,
-   "secs": 10.0
+   "secs": 13.4
   },
   {
    "company": "MetLife",
@@ -2003,7 +2005,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.6
+   "secs": 7.5
   },
   {
    "company": "Magyar Fejlesztési Bank (MFB)",
@@ -2014,7 +2016,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.8
+   "secs": 9.3
   },
   {
    "company": "Microsoft Magyarország",
@@ -2025,7 +2027,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.3
+   "secs": 7.4
   },
   {
    "company": "Möbelix",
@@ -2036,7 +2038,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.5
+   "secs": 6.6
   },
   {
    "company": "MOL Csoport",
@@ -2063,11 +2065,11 @@
    "slug": "morgan-stanley",
    "ats": "render",
    "status": "ok",
-   "count": 12,
+   "count": 16,
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.7
+   "secs": 7.2
   },
   {
    "company": "MTVA (Médiaszolgáltatás-támogató és Vagyonkezelő Alap)",
@@ -2078,7 +2080,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 10.6
+   "secs": 10.2
   },
   {
    "company": "Müpa Budapest",
@@ -2089,7 +2091,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.6
+   "secs": 8.2
   },
   {
    "company": "MVM Csoport",
@@ -2100,7 +2102,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.0
+   "secs": 8.8
   },
   {
    "company": "Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH)",
@@ -2111,7 +2113,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.0
+   "secs": 1.9
   },
   {
    "company": "Nemzeti Adó- és Vámhivatal",
@@ -2122,7 +2124,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.0
+   "secs": 1.8
   },
   {
    "company": "Nemzeti Kommunikációs Hivatal",
@@ -2133,7 +2135,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.7
+   "secs": 8.6
   },
   {
    "company": "Nemzeti Média- és Hírközlési Hatóság (NMHH)",
@@ -2144,7 +2146,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.7
+   "secs": 8.3
   },
   {
    "company": "Néprajzi Múzeum",
@@ -2155,7 +2157,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.5
+   "secs": 1.4
   },
   {
    "company": "Nestlé",
@@ -2166,7 +2168,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.6
+   "secs": 12.2
   },
   {
    "company": "NN Biztosító",
@@ -2186,7 +2188,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.4
+   "secs": 8.3
   },
   {
    "company": "Nokia Budapest",
@@ -2204,11 +2206,11 @@
    "slug": "notino",
    "ats": "render",
    "status": "ok",
-   "count": 15,
+   "count": 16,
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 92.5
+   "secs": 90.1
   },
   {
    "company": "Novartis",
@@ -2219,7 +2221,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 92.5
+   "secs": 91.6
   },
   {
    "company": "Novo Nordisk",
@@ -2230,18 +2232,18 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 109.5
+   "secs": 105.9
   },
   {
    "company": "OBI",
    "slug": "obi",
    "ats": "html",
    "status": "ok",
-   "count": 22,
+   "count": 20,
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.8
+   "secs": 1.9
   },
   {
    "company": "Óbudai Egyetem",
@@ -2252,7 +2254,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 11.0
+   "secs": 10.2
   },
   {
    "company": "Omnicom Media Group",
@@ -2272,7 +2274,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.6
+   "secs": 12.3
   },
   {
    "company": "One Magyarország",
@@ -2283,7 +2285,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 15.3
+   "secs": 14.4
   },
   {
    "company": "Opella",
@@ -2303,7 +2305,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.7
+   "secs": 7.5
   },
   {
    "company": "Országos Mentőszolgálat",
@@ -2314,7 +2316,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 10.2
+   "secs": 10.0
   },
   {
    "company": "Országos Onkológiai Intézet",
@@ -2325,7 +2327,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 10.1
+   "secs": 10.7
   },
   {
    "company": "OTP Bank",
@@ -2336,7 +2338,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 13.7
+   "secs": 13.1
   },
   {
    "company": "OTP Mobil (SimplePay)",
@@ -2347,7 +2349,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.5
+   "secs": 7.4
   },
   {
    "company": "Paks II. Atomerőmű",
@@ -2358,7 +2360,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 10.9
+   "secs": 10.6
   },
   {
    "company": "Penny Market",
@@ -2369,7 +2371,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.1
+   "secs": 8.8
   },
   {
    "company": "PepsiCo",
@@ -2398,7 +2400,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 3.5
+   "secs": 3.8
   },
   {
    "company": "Pfizer",
@@ -2418,7 +2420,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 7.5
+   "secs": 7.8
   },
   {
    "company": "Philips",
@@ -2429,7 +2431,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 7.3
+   "secs": 8.0
   },
   {
    "company": "Phoenix Pharma",
@@ -2440,7 +2442,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.1
+   "secs": 1.9
   },
   {
    "company": "Pick Szeged",
@@ -2451,7 +2453,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 13,
-   "secs": 13.8
+   "secs": 13.3
   },
   {
    "company": "Porsche Hungaria",
@@ -2462,7 +2464,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 14.1
+   "secs": 13.5
   },
   {
    "company": "Praktiker",
@@ -2473,7 +2475,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.5
+   "secs": 9.3
   },
   {
    "company": "Prezi",
@@ -2495,7 +2497,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 92.9
+   "secs": 94.4
   },
   {
    "company": "Publicis Groupe",
@@ -2526,7 +2528,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.9
+   "secs": 8.2
   },
   {
    "company": "Reckitt",
@@ -2537,7 +2539,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.5
+   "secs": 12.2
   },
   {
    "company": "Red Bull",
@@ -2548,7 +2550,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.8
+   "secs": 7.3
   },
   {
    "company": "Republic Group",
@@ -2559,7 +2561,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.8
+   "secs": 1.7
   },
   {
    "company": "Revolut",
@@ -2570,29 +2572,29 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.8
+   "secs": 7.5
   },
   {
    "company": "Rheinmetall",
    "slug": "rheinmetall",
    "ats": "render",
-   "status": "ok",
-   "count": 2,
+   "status": "empty",
+   "count": 0,
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.3
+   "secs": 6.7
   },
   {
    "company": "Richter Gedeon",
    "slug": "richter-gedeon",
    "ats": "successfactors",
    "status": "ok",
-   "count": 42,
+   "count": 39,
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 11.2
+   "secs": 31.3
   },
   {
    "company": "Roche",
@@ -2603,18 +2605,18 @@
    "error": "",
    "method": "phenom",
    "requests": 360,
-   "secs": 316.7
+   "secs": 317.8
   },
   {
    "company": "Rossmann",
    "slug": "rossmann",
    "ats": "html",
    "status": "ok",
-   "count": 28,
+   "count": 29,
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.9
+   "secs": 2.2
   },
   {
    "company": "Sabre Budapest",
@@ -2643,7 +2645,7 @@
    "error": "",
    "method": "html",
    "requests": 12,
-   "secs": 12.0
+   "secs": 15.6
   },
   {
    "company": "SAP",
@@ -2654,7 +2656,7 @@
    "error": "",
    "method": "render",
    "requests": 3,
-   "secs": 79.2
+   "secs": 78.4
   },
   {
    "company": "Schneider Electric",
@@ -2665,7 +2667,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 77.8
+   "secs": 77.0
   },
   {
    "company": "Semmelweis Egyetem",
@@ -2676,7 +2678,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 10.1
+   "secs": 9.7
   },
   {
    "company": "SEON",
@@ -2687,14 +2689,14 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.0
+   "secs": 6.7
   },
   {
    "company": "Shapr3D",
    "slug": "shapr3d",
    "ats": "html",
-   "status": "ok",
-   "count": 3,
+   "status": "empty",
+   "count": 0,
    "error": "",
    "method": "render",
    "requests": 1,
@@ -2718,7 +2720,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.8
+   "secs": 1.7
   },
   {
    "company": "Siemens",
@@ -2729,7 +2731,7 @@
    "error": "",
    "method": "html",
    "requests": 12,
-   "secs": 23.7
+   "secs": 26.3
   },
   {
    "company": "Spar",
@@ -2740,7 +2742,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.2
+   "secs": 8.6
   },
   {
    "company": "Stada",
@@ -2751,7 +2753,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 111.6
+   "secs": 107.9
   },
   {
    "company": "Starcom",
@@ -2762,7 +2764,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.3
+   "secs": 2.1
   },
   {
    "company": "Supercharge",
@@ -2773,7 +2775,7 @@
    "error": "",
    "method": "lever",
    "requests": 1,
-   "secs": 1.3
+   "secs": 1.2
   },
   {
    "company": "Szabályozott Tevékenységek Felügyeleti Hatósága",
@@ -2784,7 +2786,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 11.5
+   "secs": 12.4
   },
   {
    "company": "Szallas Group",
@@ -2815,7 +2817,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.2
+   "secs": 1.0
   },
   {
    "company": "Tata Consultancy Services",
@@ -2826,7 +2828,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 11.4
+   "secs": 11.5
   },
   {
    "company": "Tesco",
@@ -2848,18 +2850,18 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.8
+   "secs": 9.0
   },
   {
    "company": "Thermo Fisher Scientific",
    "slug": "thermo-fisher-scientific",
    "ats": "phenom",
    "status": "ok",
-   "count": 17,
+   "count": 15,
    "error": "",
    "method": "phenom",
    "requests": 360,
-   "secs": 305.5
+   "secs": 306.1
   },
   {
    "company": "thyssenkrupp Budapest",
@@ -2870,7 +2872,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.2
+   "secs": 9.0
   },
   {
    "company": "Toyota Central Europe",
@@ -2890,7 +2892,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.4
+   "secs": 9.1
   },
   {
    "company": "Turbine AI",
@@ -2912,7 +2914,7 @@
    "error": "",
    "method": "html",
    "requests": 12,
-   "secs": 34.1
+   "secs": 33.6
   },
   {
    "company": "Unilever",
@@ -2923,7 +2925,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.3
+   "secs": 1.1
   },
   {
    "company": "Unilever Budapest Business Service Centre",
@@ -2934,7 +2936,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.7
+   "secs": 1.6
   },
   {
    "company": "Union Biztosító",
@@ -2945,7 +2947,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.7
+   "secs": 8.6
   },
   {
    "company": "UNIQA Biztosító",
@@ -2956,7 +2958,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.8
+   "secs": 8.6
   },
   {
    "company": "Veolia Energia Magyarország",
@@ -2967,7 +2969,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.1
+   "secs": 2.3
   },
   {
    "company": "Viatris",
@@ -2996,7 +2998,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.0
+   "secs": 7.1
   },
   {
    "company": "Vodafone Intelligent Solutions (VOIS) Budapest",
@@ -3007,7 +3009,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 15,
-   "secs": 15.7
+   "secs": 17.1
   },
   {
    "company": "Volánbusz",
@@ -3018,29 +3020,29 @@
    "error": "",
    "method": "html",
    "requests": 12,
-   "secs": 13.2
+   "secs": 13.5
   },
   {
    "company": "Wise",
    "slug": "wise",
    "ats": "sitemap",
    "status": "ok",
-   "count": 22,
+   "count": 21,
    "error": "",
    "method": "sitemap",
    "requests": 1,
-   "secs": 1.1
+   "secs": 1.2
   },
   {
    "company": "Wizz Air",
    "slug": "wizz-air",
    "ats": "successfactors",
    "status": "ok",
-   "count": 37,
+   "count": 36,
    "error": "",
    "method": "successfactors",
    "requests": 13,
-   "secs": 13.7
+   "secs": 17.1
   },
   {
    "company": "Wolt",
@@ -3051,7 +3053,7 @@
    "error": "",
    "method": "greenhouse",
    "requests": 1,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "company": "Wolters Kluwer",
@@ -3071,14 +3073,14 @@
    "error": "",
    "method": "greenhouse",
    "requests": 1,
-   "secs": 0.7
+   "secs": 0.8
   },
   {
    "company": "Yettel",
    "slug": "yettel",
    "ats": "successfactors",
    "status": "ok",
-   "count": 27,
+   "count": 28,
    "error": "",
    "method": "successfactors",
    "requests": 12,
