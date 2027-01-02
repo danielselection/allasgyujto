@@ -1,9 +1,9 @@
 {
- "generatedAt": "2027-01-01T12:08:24+00:00",
+ "generatedAt": "2027-01-02T11:13:28+00:00",
  "summary": {
-  "ok": 142,
-  "empty": 110,
-  "fail": 34
+  "ok": 120,
+  "empty": 105,
+  "fail": 61
  },
  "companies": [
   {
@@ -15,7 +15,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 13,
-   "secs": 15.2
+   "secs": 14.3
   },
   {
    "company": "ABB",
@@ -26,7 +26,7 @@
    "error": "",
    "method": "phenom",
    "requests": 12,
-   "secs": 10.7
+   "secs": 10.2
   },
   {
    "company": "AbbVie",
@@ -37,7 +37,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.5
+   "secs": 7.8
   },
   {
    "company": "Accenture",
@@ -57,7 +57,7 @@
    "error": "",
    "method": "smartrecruiters",
    "requests": 12,
-   "secs": 9.2
+   "secs": 9.0
   },
   {
    "company": "AImotive",
@@ -68,7 +68,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.4
+   "secs": 1.3
   },
   {
    "company": "Aldi",
@@ -79,7 +79,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.1
+   "secs": 1.8
   },
   {
    "company": "Alfa Vienna Insurance Group",
@@ -90,7 +90,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.7
+   "secs": 8.3
   },
   {
    "company": "Alföldvíz",
@@ -101,7 +101,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.9
+   "secs": 7.5
   },
   {
    "company": "Allianz Hungária",
@@ -112,7 +112,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.9
+   "secs": 6.7
   },
   {
    "company": "Allianz Technology",
@@ -123,7 +123,7 @@
    "error": "",
    "method": "phenom",
    "requests": 12,
-   "secs": 11.2
+   "secs": 10.2
   },
   {
    "company": "ALTEO",
@@ -134,7 +134,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 10.2
+   "secs": 8.7
   },
   {
    "company": "Alza",
@@ -145,7 +145,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.7
+   "secs": 6.5
   },
   {
    "company": "AmRest (KFC, Starbucks)",
@@ -156,7 +156,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.4
+   "secs": 11.5
   },
   {
    "company": "Árukereső (Heureka Group)",
@@ -167,7 +167,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.9
+   "secs": 6.4
   },
   {
    "company": "AstraZeneca",
@@ -187,18 +187,16 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.7
+   "secs": 7.9
   },
   {
    "company": "Audi Hungaria",
    "slug": "audi-hungaria",
    "ats": "html",
-   "status": "empty",
+   "status": "fail",
    "count": 0,
-   "error": "",
-   "method": "render",
-   "requests": 1,
-   "secs": 8.9
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://audi.hu/allasok/\", waiting until \"domcontentloaded\"\n",
+   "method": "render"
   },
   {
    "company": "Avis Budget Group Budapest",
@@ -209,7 +207,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.2
+   "secs": 1.0
   },
   {
    "company": "Ayvens",
@@ -229,7 +227,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.6
+   "secs": 8.1
   },
   {
    "company": "Bauhaus",
@@ -240,7 +238,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.6
+   "secs": 6.9
   },
   {
    "company": "Bayer",
@@ -251,7 +249,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 94.5
+   "secs": 89.8
   },
   {
    "company": "Béres Gyógyszergyár",
@@ -262,7 +260,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.3
+   "secs": 6.6
   },
   {
    "company": "Betsson Group",
@@ -273,7 +271,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.7
+   "secs": 6.5
   },
   {
    "company": "Biggeorge",
@@ -284,7 +282,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.9
+   "secs": 7.5
   },
   {
    "company": "Bitrise",
@@ -295,7 +293,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.2
+   "secs": 6.8
   },
   {
    "company": "BKK",
@@ -317,7 +315,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.7
+   "secs": 1.4
   },
   {
    "company": "Black Cell",
@@ -328,7 +326,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.7
+   "secs": 1.6
   },
   {
    "company": "BlackRock Budapest",
@@ -339,7 +337,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.1
+   "secs": 1.0
   },
   {
    "company": "Bluebird International",
@@ -350,18 +348,18 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 10.9
+   "secs": 6.6
   },
   {
    "company": "BMW Group Hungary",
    "slug": "bmw-group-hungary",
    "ats": "render",
    "status": "ok",
-   "count": 4,
+   "count": 5,
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.6
+   "secs": 7.8
   },
   {
    "company": "Boehringer Ingelheim",
@@ -372,7 +370,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 10.9
+   "secs": 10.8
   },
   {
    "company": "Bolt",
@@ -383,29 +381,25 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.3
+   "secs": 1.2
   },
   {
    "company": "Bonafarm",
    "slug": "bonafarm",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 45,
-   "error": "",
-   "method": "successfactors",
-   "requests": 13,
-   "secs": 13.0
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://karrier.bonafarmcsoport.hu/search/?q=marketing\", waiting until \"domcontentloaded\"\n",
+   "method": "render"
   },
   {
    "company": "Borsodi Sörgyár (Molson Coors)",
    "slug": "borsodi-sorgyar",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 5,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 10.9
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.molsoncoors.com/MolsonCoors_UK/search/?q=marketing&locationsearch=Hungary\", waiti",
+   "method": "render"
   },
   {
    "company": "Bosch",
@@ -416,7 +410,7 @@
    "error": "",
    "method": "smartrecruiters",
    "requests": 12,
-   "secs": 9.7
+   "secs": 9.5
   },
   {
    "company": "Boston Consulting Group",
@@ -427,7 +421,7 @@
    "error": "",
    "method": "phenom",
    "requests": 12,
-   "secs": 10.7
+   "secs": 10.6
   },
   {
    "company": "BP Business Service Centre Budapest",
@@ -447,7 +441,7 @@
    "error": "",
    "method": "html",
    "requests": 12,
-   "secs": 14.0
+   "secs": 12.8
   },
   {
    "company": "Budapest Airport",
@@ -458,7 +452,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.7
+   "secs": 7.4
   },
   {
    "company": "Budapest Gyógyfürdői és Hévizei",
@@ -469,7 +463,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.8
+   "secs": 7.7
   },
   {
    "company": "Budapesti Corvinus Egyetem",
@@ -480,7 +474,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.2
+   "secs": 8.5
   },
   {
    "company": "Budapesti Gazdasági Egyetem",
@@ -491,7 +485,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.8
+   "secs": 7.9
   },
   {
    "company": "Budapesti Közlekedési Zrt. (BKV)",
@@ -502,7 +496,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.6
+   "secs": 1.3
   },
   {
    "company": "Budapesti Metropolitan Egyetem",
@@ -513,7 +507,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.1
+   "secs": 7.8
   },
   {
    "company": "Budapesti Műszaki és Gazdaságtudományi Egyetem",
@@ -524,18 +518,16 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.3
+   "secs": 1.4
   },
   {
    "company": "Bunge",
    "slug": "bunge",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 7,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 11.7
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.bunge.com/search/?q=marketing&locationsearch=Budapest\", waiting until \"domcontent",
+   "method": "render"
   },
   {
    "company": "Café Communications",
@@ -546,7 +538,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.8
+   "secs": 1.6
   },
   {
    "company": "Canon",
@@ -557,29 +549,25 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.4
+   "secs": 8.1
   },
   {
    "company": "Capgemini",
    "slug": "capgemini",
    "ats": "successfactors",
-   "status": "empty",
+   "status": "fail",
    "count": 0,
-   "error": "",
-   "method": "render",
-   "requests": 12,
-   "secs": 101.2
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.capgemini.com/search/?q=marketing&locationsearch=Budapest\", waiting until \"dom",
+   "method": "render"
   },
   {
    "company": "Carlsberg",
    "slug": "carlsberg",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 10,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 12.3
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.carlsberg.com/search/?q=marketing&locationsearch=Hungary\", waiting until \"domc",
+   "method": "render"
   },
   {
    "company": "CBA",
@@ -590,18 +578,16 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.7
+   "secs": 8.0
   },
   {
    "company": "CIB Bank",
    "slug": "cib-bank",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 16,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 11.9
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.intesasanpaolo.com/go/Jobs-CIB_HU/9669601/?q=marketing\", waiting until \"domconten",
+   "method": "render"
   },
   {
    "company": "CIG Pannónia",
@@ -612,7 +598,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.9
+   "secs": 2.8
   },
   {
    "company": "Citi Budapest",
@@ -643,7 +629,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 112.5
+   "secs": 114.8
   },
   {
    "company": "Cognizant",
@@ -654,7 +640,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.2
+   "secs": 6.5
   },
   {
    "company": "Colgate-Palmolive",
@@ -665,7 +651,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 88.0
+   "secs": 89.2
   },
   {
    "company": "Commsignia",
@@ -676,7 +662,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.0
+   "secs": 6.6
   },
   {
    "company": "Continental",
@@ -687,7 +673,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.8
+   "secs": 7.5
   },
   {
    "company": "Cordia",
@@ -698,7 +684,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.4
+   "secs": 8.7
   },
   {
    "company": "Craft",
@@ -709,7 +695,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.5
+   "secs": 7.0
   },
   {
    "company": "Danone",
@@ -720,7 +706,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.9
+   "secs": 2.1
   },
   {
    "company": "Danubius Hotels",
@@ -731,7 +717,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.9
+   "secs": 1.7
   },
   {
    "company": "Decathlon",
@@ -742,7 +728,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 11.8
+   "secs": 10.9
   },
   {
    "company": "Deichmann",
@@ -753,7 +739,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.1
+   "secs": 7.7
   },
   {
    "company": "Dél-pesti Centrumkórház – Országos Hematológiai és Infektológiai Intézet",
@@ -764,7 +750,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.5
+   "secs": 2.5
   },
   {
    "company": "Dell Technologies",
@@ -775,7 +761,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.2
+   "secs": 7.3
   },
   {
    "company": "Deloitte",
@@ -786,7 +772,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.5
+   "secs": 2.3
   },
   {
    "company": "Dentsu",
@@ -806,7 +792,7 @@
    "error": "",
    "method": "greenhouse",
    "requests": 1,
-   "secs": 0.7
+   "secs": 0.6
   },
   {
    "company": "Deutsche Telekom IT Solutions",
@@ -817,7 +803,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.8
+   "secs": 7.6
   },
   {
    "company": "DHL",
@@ -828,7 +814,7 @@
    "error": "",
    "method": "phenom",
    "requests": 360,
-   "secs": 308.6
+   "secs": 303.7
   },
   {
    "company": "Diageo",
@@ -848,7 +834,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.5
+   "secs": 6.9
   },
   {
    "company": "Digitális Magyarország Ügynökség",
@@ -859,7 +845,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.4
+   "secs": 43.3
   },
   {
    "company": "Diligent Budapest",
@@ -870,7 +856,7 @@
    "error": "",
    "method": "greenhouse",
    "requests": 1,
-   "secs": 0.7
+   "secs": 0.6
   },
   {
    "company": "dm",
@@ -890,7 +876,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.0
+   "secs": 7.6
   },
   {
    "company": "Dometic",
@@ -901,7 +887,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.3
+   "secs": 6.6
   },
   {
    "company": "Dreher",
@@ -912,7 +898,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 93.9
+   "secs": 91.9
   },
   {
    "company": "E.ON Hungária",
@@ -934,7 +920,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 13,
-   "secs": 14.7
+   "secs": 13.7
   },
   {
    "company": "Egon Zehnder",
@@ -956,7 +942,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.4
+   "secs": 7.6
   },
   {
    "company": "Eli Lilly",
@@ -967,7 +953,7 @@
    "error": "",
    "method": "phenom",
    "requests": 12,
-   "secs": 10.8
+   "secs": 10.9
   },
   {
    "company": "eMAG",
@@ -978,7 +964,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.0
+   "secs": 6.5
   },
   {
    "company": "Emarsys (SAP)",
@@ -989,7 +975,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 82.6
+   "secs": 78.7
   },
   {
    "company": "ENGIE Hungária",
@@ -1004,12 +990,10 @@
    "company": "Eötvös Loránd Tudományegyetem",
    "slug": "eotvos-lorand-tudomanyegyetem",
    "ats": "html",
-   "status": "empty",
+   "status": "fail",
    "count": 0,
-   "error": "",
-   "method": "render",
-   "requests": 1,
-   "secs": 7.7
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.elte.hu/allaspalyazatok\", waiting until \"domcontentloaded\"\n",
+   "method": "render"
   },
   {
    "company": "EPAM Systems",
@@ -1020,18 +1004,18 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.2
+   "secs": 7.0
   },
   {
    "company": "Ericsson",
    "slug": "ericsson",
    "ats": "html",
    "status": "ok",
-   "count": 10,
+   "count": 11,
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.1
+   "secs": 7.3
   },
   {
    "company": "Erste Bank",
@@ -1042,7 +1026,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.3
+   "secs": 8.6
   },
   {
    "company": "Essity",
@@ -1062,7 +1046,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.7
+   "secs": 8.4
   },
   {
    "company": "Euronics",
@@ -1073,7 +1057,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.2
+   "secs": 7.7
   },
   {
    "company": "Evosoft (Siemens)",
@@ -1084,7 +1068,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.4
+   "secs": 2.3
   },
   {
    "company": "Magyar Export-Import Bank (Eximbank)",
@@ -1095,7 +1079,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 10.8
+   "secs": 10.7
   },
   {
    "company": "ExxonMobil Budapest",
@@ -1106,18 +1090,16 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 9.5
+   "secs": 11.2
   },
   {
    "company": "EY",
    "slug": "ey",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 32,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 13.4
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.ey.com/ey/search/?q=marketing&locationsearch=Budapest\", waiting until \"domcont",
+   "method": "render"
   },
   {
    "company": "Ferrero",
@@ -1128,7 +1110,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.6
+   "secs": 7.0
   },
   {
    "company": "foodora",
@@ -1139,7 +1121,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.3
+   "secs": 6.8
   },
   {
    "company": "Formlabs Budapest",
@@ -1150,7 +1132,7 @@
    "error": "",
    "method": "greenhouse",
    "requests": 1,
-   "secs": 0.7
+   "secs": 0.6
   },
   {
    "company": "Főtáv",
@@ -1161,7 +1143,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.0
+   "secs": 8.4
   },
   {
    "company": "Budapest Főváros Önkormányzata",
@@ -1172,7 +1154,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.7
+   "secs": 8.4
   },
   {
    "company": "Fővárosi Csatornázási Művek",
@@ -1183,7 +1165,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.9
+   "secs": 1.6
   },
   {
    "company": "Fővárosi Vízművek",
@@ -1214,7 +1196,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.2
+   "secs": 7.8
   },
   {
    "company": "FrieslandCampina",
@@ -1225,7 +1207,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 96.1
+   "secs": 90.2
   },
   {
    "company": "Futureal",
@@ -1236,7 +1218,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.3
+   "secs": 6.8
   },
   {
    "company": "Gazdasági Versenyhivatal",
@@ -1258,7 +1240,7 @@
    "error": "",
    "method": "phenom",
    "requests": 360,
-   "secs": 275.1
+   "secs": 272.9
   },
   {
    "company": "Generali Biztosító",
@@ -1269,7 +1251,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 9.9
+   "secs": 9.8
   },
   {
    "company": "GoTo (LogMeIn)",
@@ -1289,7 +1271,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.6
+   "secs": 7.8
   },
   {
    "company": "Groupama Biztosító",
@@ -1300,7 +1282,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.5
+   "secs": 8.0
   },
   {
    "company": "GSK",
@@ -1311,7 +1293,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 7.9
+   "secs": 6.9
   },
   {
    "company": "GYSEV",
@@ -1322,7 +1304,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.0
+   "secs": 7.8
   },
   {
    "company": "H&M",
@@ -1333,7 +1315,7 @@
    "error": "",
    "method": "smartrecruiters",
    "requests": 12,
-   "secs": 9.1
+   "secs": 9.0
   },
   {
    "company": "Heim Pál Országos Gyermekgyógyászati Intézet",
@@ -1344,18 +1326,16 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.8
+   "secs": 6.7
   },
   {
    "company": "Heineken Hungária",
    "slug": "heineken-hungaria",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 3,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 10.7
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://theheinekencompany-rmk.jobs.hr.cloud.sap/Hungary/search/?q=marketing&optionsFacetsDD_c",
+   "method": "render"
   },
   {
    "company": "HELL Energy",
@@ -1366,7 +1346,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.0
+   "secs": 7.6
   },
   {
    "company": "Henkel",
@@ -1377,7 +1357,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.2
+   "secs": 7.5
   },
   {
    "company": "HEPA Magyar Exportfejlesztési Ügynökség",
@@ -1388,7 +1368,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.7
+   "secs": 8.5
   },
   {
    "company": "Hiflylabs",
@@ -1406,11 +1386,11 @@
    "slug": "hilti",
    "ats": "html",
    "status": "ok",
-   "count": 5,
+   "count": 20,
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.0
+   "secs": 7.4
   },
   {
    "company": "HP",
@@ -1421,7 +1401,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.5
+   "secs": 8.0
   },
   {
    "company": "Hungaroring Sport",
@@ -1432,7 +1412,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 4.4
+   "secs": 4.1
   },
   {
    "company": "IBM",
@@ -1443,7 +1423,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.0
+   "secs": 7.2
   },
   {
    "company": "IKEA",
@@ -1454,18 +1434,18 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 0.9
+   "secs": 0.7
   },
   {
    "company": "ingatlan.com",
    "slug": "ingatlan-com",
    "ats": "html",
-   "status": "ok",
-   "count": 2,
+   "status": "empty",
+   "count": 0,
    "error": "",
-   "method": "html",
+   "method": "render",
    "requests": 1,
-   "secs": 2.1
+   "secs": 6.8
   },
   {
    "company": "Invia",
@@ -1476,7 +1456,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.6
+   "secs": 6.5
   },
   {
    "company": "Iparművészeti Múzeum",
@@ -1487,7 +1467,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.5
+   "secs": 8.2
   },
   {
    "company": "iStyle",
@@ -1498,7 +1478,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.3
+   "secs": 1.1
   },
   {
    "company": "Jabil",
@@ -1509,7 +1489,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.1
+   "secs": 0.8
   },
   {
    "company": "Janus Henderson Investors",
@@ -1520,7 +1500,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 9.1
+   "secs": 10.9
   },
   {
    "company": "Jófogás (Adevinta)",
@@ -1531,7 +1511,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.8
+   "secs": 6.5
   },
   {
    "company": "Johnson & Johnson",
@@ -1546,12 +1526,10 @@
    "company": "JTI",
    "slug": "jti",
    "ats": "successfactors",
-   "status": "empty",
+   "status": "fail",
    "count": 0,
-   "error": "",
-   "method": "render",
-   "requests": 12,
-   "secs": 94.8
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.jti.com/search/?q=marketing&locationsearch=Hungary\", waiting until \"domcontentloa",
+   "method": "render"
   },
   {
    "company": "JYSK",
@@ -1562,7 +1540,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.8
+   "secs": 8.0
   },
   {
    "company": "K&H Bank",
@@ -1573,7 +1551,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.3
+   "secs": 8.2
   },
   {
    "company": "Kardex",
@@ -1588,23 +1566,19 @@
    "company": "Knorr-Bremse",
    "slug": "knorr-bremse",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 5,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 12.0
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.knorr-bremse.com/search/?q=marketing&locationsearch=Budapest\", waiting until \"",
+   "method": "render"
   },
   {
    "company": "Közbeszerzési Hatóság",
    "slug": "kozbeszerzesi-hatosag",
    "ats": "html",
-   "status": "empty",
+   "status": "fail",
    "count": 0,
-   "error": "",
-   "method": "render",
-   "requests": 1,
-   "secs": 7.9
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.kozbeszerzes.hu/karrier/\", waiting until \"domcontentloaded\"\n",
+   "method": "render"
   },
   {
    "company": "Közép-európai Egyetem (CEU)",
@@ -1615,7 +1589,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.2
+   "secs": 11.5
   },
   {
    "company": "KPMG",
@@ -1626,7 +1600,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.7
+   "secs": 8.2
   },
   {
    "company": "Krka",
@@ -1637,7 +1611,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.2
+   "secs": 8.0
   },
   {
    "company": "L'Oréal Magyarország",
@@ -1648,18 +1622,16 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.2
+   "secs": 7.4
   },
   {
    "company": "Lechner Tudásközpont",
    "slug": "lechner-tudaskozpont",
    "ats": "html",
-   "status": "empty",
+   "status": "fail",
    "count": 0,
-   "error": "",
-   "method": "render",
-   "requests": 1,
-   "secs": 10.6
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://lechnerkozpont.hu/karrier\", waiting until \"domcontentloaded\"\n",
+   "method": "render"
   },
   {
    "company": "LEGO",
@@ -1679,18 +1651,18 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.9
+   "secs": 7.5
   },
   {
    "company": "LG Electronics",
    "slug": "lg-electronics",
    "ats": "successfactors",
    "status": "ok",
-   "count": 51,
+   "count": 49,
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 111.0
+   "secs": 108.7
   },
   {
    "company": "Libri",
@@ -1701,7 +1673,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.5
+   "secs": 7.7
   },
   {
    "company": "Lidl",
@@ -1712,7 +1684,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.5
+   "secs": 7.3
   },
   {
    "company": "LPP (Reserved)",
@@ -1723,7 +1695,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.5
+   "secs": 8.3
   },
   {
    "company": "Magnet Bank",
@@ -1743,14 +1715,14 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.5
+   "secs": 7.2
   },
   {
    "company": "Magyar Államkincstár",
    "slug": "magyar-allamkincstar",
    "ats": "html",
    "status": "ok",
-   "count": 20,
+   "count": 18,
    "error": "",
    "method": "html",
    "requests": 1,
@@ -1765,18 +1737,18 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 6.1
+   "secs": 1.2
   },
   {
    "company": "Magyar Nemzeti Bank",
    "slug": "magyar-nemzeti-bank",
    "ats": "html",
    "status": "ok",
-   "count": 6,
+   "count": 5,
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.8
+   "secs": 1.6
   },
   {
    "company": "Magyar Nemzeti Múzeum",
@@ -1787,7 +1759,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.8
+   "secs": 6.4
   },
   {
    "company": "Magyar Posta",
@@ -1798,7 +1770,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.2
+   "secs": 7.9
   },
   {
    "company": "Magyar Suzuki",
@@ -1809,7 +1781,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.8
+   "secs": 1.7
   },
   {
    "company": "Magyar Telekom",
@@ -1820,7 +1792,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.1
+   "secs": 7.7
   },
   {
    "company": "Magyar Természettudományi Múzeum",
@@ -1831,7 +1803,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.0
+   "secs": 7.5
   },
   {
    "company": "Magyar Turisztikai Ügynökség",
@@ -1842,7 +1814,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.8
+   "secs": 7.4
   },
   {
    "company": "Market Építő",
@@ -1862,18 +1834,16 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 7.6
+   "secs": 7.3
   },
   {
    "company": "Master Good",
    "slug": "master-good",
    "ats": "render",
-   "status": "empty",
+   "status": "fail",
    "count": 0,
-   "error": "",
-   "method": "render",
-   "requests": 0,
-   "secs": 7.1
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://allas.mastergood.hu/\", waiting until \"domcontentloaded\"\n",
+   "method": "render"
   },
   {
    "company": "Mastercard Budapest",
@@ -1884,7 +1854,7 @@
    "error": "",
    "method": "phenom",
    "requests": 12,
-   "secs": 10.7
+   "secs": 10.5
   },
   {
    "company": "MÁV Csoport",
@@ -1895,7 +1865,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.5
+   "secs": 1.6
   },
   {
    "company": "MBH Bank",
@@ -1906,7 +1876,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.6
+   "secs": 9.3
   },
   {
    "company": "McCann Budapest",
@@ -1917,7 +1887,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.7
+   "secs": 7.8
   },
   {
    "company": "McDonald's",
@@ -1928,7 +1898,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.9
+   "secs": 6.5
   },
   {
    "company": "McKinsey Budapest",
@@ -1943,12 +1913,10 @@
    "company": "MediaMarkt",
    "slug": "mediamarkt",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 17,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 12.1
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.mediamarktsaturn.com/MediaMarktHU/search/?q=marketing&locale=hu_HU\", waiting u",
+   "method": "render"
   },
   {
    "company": "Mediaworks",
@@ -1959,7 +1927,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.3
+   "secs": 8.4
   },
   {
    "company": "Medicover",
@@ -1970,7 +1938,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.7
+   "secs": 6.8
   },
   {
    "company": "Mercedes-Benz Hungary",
@@ -1981,7 +1949,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.8
+   "secs": 9.1
   },
   {
    "company": "MET Group",
@@ -1992,7 +1960,7 @@
    "error": "",
    "method": "smartrecruiters",
    "requests": 12,
-   "secs": 9.2
+   "secs": 9.3
   },
   {
    "company": "MetLife",
@@ -2003,7 +1971,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.0
+   "secs": 9.1
   },
   {
    "company": "Magyar Fejlesztési Bank (MFB)",
@@ -2014,7 +1982,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 11.8
+   "secs": 11.5
   },
   {
    "company": "Microsoft Magyarország",
@@ -2025,7 +1993,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.0
+   "secs": 7.6
   },
   {
    "company": "Möbelix",
@@ -2036,7 +2004,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 6.9
+   "secs": 6.4
   },
   {
    "company": "MOL Csoport",
@@ -2063,11 +2031,11 @@
    "slug": "morgan-stanley",
    "ats": "render",
    "status": "ok",
-   "count": 13,
+   "count": 11,
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.4
+   "secs": 7.0
   },
   {
    "company": "MTVA (Médiaszolgáltatás-támogató és Vagyonkezelő Alap)",
@@ -2078,7 +2046,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.1
+   "secs": 9.2
   },
   {
    "company": "Müpa Budapest",
@@ -2089,7 +2057,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.6
+   "secs": 9.2
   },
   {
    "company": "MVM Csoport",
@@ -2122,7 +2090,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.5
+   "secs": 1.6
   },
   {
    "company": "Nemzeti Kommunikációs Hivatal",
@@ -2144,7 +2112,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.4
+   "secs": 7.8
   },
   {
    "company": "Néprajzi Múzeum",
@@ -2155,18 +2123,16 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.6
+   "secs": 1.3
   },
   {
    "company": "Nestlé",
    "slug": "nestle",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 3,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 10.8
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://jobdetails.nestle.com/search/?q=marketing&locationsearch=Budapest\", waiting until \"dom",
+   "method": "render"
   },
   {
    "company": "NN Biztosító",
@@ -2186,7 +2152,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.0
+   "secs": 7.7
   },
   {
    "company": "Nokia Budapest",
@@ -2197,40 +2163,38 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.8
+   "secs": 7.3
   },
   {
    "company": "Notino",
    "slug": "notino",
    "ats": "render",
    "status": "ok",
-   "count": 21,
+   "count": 14,
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 90.4
+   "secs": 86.9
   },
   {
    "company": "Novartis",
    "slug": "novartis",
    "ats": "html",
-   "status": "ok",
-   "count": 1,
+   "status": "empty",
+   "count": 0,
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 98.0
+   "secs": 77.0
   },
   {
    "company": "Novo Nordisk",
    "slug": "novo-nordisk",
    "ats": "successfactors",
-   "status": "empty",
+   "status": "fail",
    "count": 0,
-   "error": "",
-   "method": "render",
-   "requests": 12,
-   "secs": 99.5
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.novonordisk.com/search/?q=marketing&locationsearch=Hungary\", waiting until \"do",
+   "method": "render"
   },
   {
    "company": "OBI",
@@ -2241,7 +2205,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.4
+   "secs": 1.2
   },
   {
    "company": "Óbudai Egyetem",
@@ -2252,7 +2216,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.9
+   "secs": 9.3
   },
   {
    "company": "Omnicom Media Group",
@@ -2267,12 +2231,10 @@
    "company": "OMV Hungária",
    "slug": "omv-hungaria",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 1,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 11.1
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.omv.com/search/?q=marketing&locationsearch=Budapest\", waiting until \"domconten",
+   "method": "render"
   },
   {
    "company": "One Magyarország",
@@ -2283,7 +2245,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.4
+   "secs": 11.8
   },
   {
    "company": "Opella",
@@ -2303,7 +2265,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.3
+   "secs": 7.1
   },
   {
    "company": "Országos Mentőszolgálat",
@@ -2314,7 +2276,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.5
+   "secs": 9.0
   },
   {
    "company": "Országos Onkológiai Intézet",
@@ -2331,12 +2293,10 @@
    "company": "OTP Bank",
    "slug": "otp-bank",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 28,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 12.1
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://karrier.otpbank.hu/search/?q=marketing\", waiting until \"domcontentloaded\"\n",
+   "method": "render"
   },
   {
    "company": "OTP Mobil (SimplePay)",
@@ -2347,7 +2307,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.4
+   "secs": 6.8
   },
   {
    "company": "Paks II. Atomerőmű",
@@ -2358,7 +2318,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.6
+   "secs": 9.4
   },
   {
    "company": "Penny Market",
@@ -2398,7 +2358,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 3.0
+   "secs": 1.9
   },
   {
    "company": "Pfizer",
@@ -2418,7 +2378,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 7.6
+   "secs": 6.9
   },
   {
    "company": "Philips",
@@ -2429,7 +2389,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 7.4
+   "secs": 7.0
   },
   {
    "company": "Phoenix Pharma",
@@ -2440,29 +2400,25 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.5
+   "secs": 1.4
   },
   {
    "company": "Pick Szeged",
    "slug": "pick-szeged",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 45,
-   "error": "",
-   "method": "successfactors",
-   "requests": 13,
-   "secs": 12.0
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://karrier.bonafarmcsoport.hu/search/?q=marketing\", waiting until \"domcontentloaded\"\n",
+   "method": "render"
   },
   {
    "company": "Porsche Hungaria",
    "slug": "porsche-hungaria",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 1,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 11.8
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.volkswagen-group.com/Porsche-Holding-Hungary/search/?q=marketing\", waiting until ",
+   "method": "render"
   },
   {
    "company": "Praktiker",
@@ -2473,7 +2429,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.0
+   "secs": 8.8
   },
   {
    "company": "Prezi",
@@ -2484,7 +2440,7 @@
    "error": "",
    "method": "bamboohr",
    "requests": 1,
-   "secs": 1.0
+   "secs": 0.8
   },
   {
    "company": "Procter & Gamble",
@@ -2495,7 +2451,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 97.5
+   "secs": 88.0
   },
   {
    "company": "Publicis Groupe",
@@ -2515,7 +2471,7 @@
    "error": "",
    "method": "render",
    "requests": 12,
-   "secs": 7.5
+   "secs": 7.1
   },
   {
    "company": "Raiffeisen Bank",
@@ -2526,18 +2482,16 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.2
+   "secs": 8.0
   },
   {
    "company": "Reckitt",
    "slug": "reckitt",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 5,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 11.1
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.reckitt.com/search/?q=marketing&locationsearch=Budapest\", waiting until \"domco",
+   "method": "render"
   },
   {
    "company": "Red Bull",
@@ -2548,51 +2502,51 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.7
+   "secs": 6.7
   },
   {
    "company": "Republic Group",
    "slug": "republic",
    "ats": "html",
-   "status": "ok",
-   "count": 9,
+   "status": "empty",
+   "count": 0,
    "error": "",
-   "method": "html",
+   "method": "render",
    "requests": 1,
-   "secs": 1.4
+   "secs": 6.9
   },
   {
    "company": "Revolut",
    "slug": "revolut",
    "ats": "html",
-   "status": "ok",
-   "count": 3,
+   "status": "empty",
+   "count": 0,
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.4
+   "secs": 6.5
   },
   {
    "company": "Rheinmetall",
    "slug": "rheinmetall",
    "ats": "render",
    "status": "ok",
-   "count": 2,
+   "count": 1,
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 7.2
+   "secs": 6.7
   },
   {
    "company": "Richter Gedeon",
    "slug": "richter-gedeon",
    "ats": "successfactors",
    "status": "ok",
-   "count": 41,
+   "count": 39,
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 10.3
+   "secs": 10.2
   },
   {
    "company": "Roche",
@@ -2603,7 +2557,7 @@
    "error": "",
    "method": "phenom",
    "requests": 360,
-   "secs": 291.9
+   "secs": 293.4
   },
   {
    "company": "Rossmann",
@@ -2614,7 +2568,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.6
+   "secs": 1.5
   },
   {
    "company": "Sabre Budapest",
@@ -2643,7 +2597,7 @@
    "error": "",
    "method": "html",
    "requests": 12,
-   "secs": 14.3
+   "secs": 13.3
   },
   {
    "company": "SAP",
@@ -2654,7 +2608,7 @@
    "error": "",
    "method": "render",
    "requests": 3,
-   "secs": 80.5
+   "secs": 77.2
   },
   {
    "company": "Schneider Electric",
@@ -2665,7 +2619,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 79.7
+   "secs": 76.5
   },
   {
    "company": "Semmelweis Egyetem",
@@ -2687,7 +2641,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 6.7
+   "secs": 7.3
   },
   {
    "company": "Shapr3D",
@@ -2698,7 +2652,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.0
+   "secs": 6.7
   },
   {
    "company": "Shell Hungary",
@@ -2718,7 +2672,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.5
+   "secs": 1.4
   },
   {
    "company": "Siemens",
@@ -2729,7 +2683,7 @@
    "error": "",
    "method": "html",
    "requests": 12,
-   "secs": 21.9
+   "secs": 21.8
   },
   {
    "company": "Spar",
@@ -2740,18 +2694,16 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.3
+   "secs": 7.9
   },
   {
    "company": "Stada",
    "slug": "stada",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 16,
-   "error": "",
-   "method": "render",
-   "requests": 12,
-   "secs": 102.1
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://jobs.stada.com/search/?q=marketing&locationsearch=Hungary\", waiting until \"domcontentl",
+   "method": "render"
   },
   {
    "company": "Starcom",
@@ -2762,7 +2714,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 1.8
+   "secs": 1.5
   },
   {
    "company": "Supercharge",
@@ -2773,7 +2725,7 @@
    "error": "",
    "method": "lever",
    "requests": 1,
-   "secs": 1.1
+   "secs": 1.0
   },
   {
    "company": "Szabályozott Tevékenységek Felügyeleti Hatósága",
@@ -2784,7 +2736,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 11.2
+   "secs": 11.0
   },
   {
    "company": "Szallas Group",
@@ -2799,12 +2751,10 @@
    "company": "Szerencsejáték Zrt.",
    "slug": "szerencsejatek-zrt",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 22,
-   "error": "",
-   "method": "successfactors",
-   "requests": 12,
-   "secs": 11.2
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://karrier.szerencsejatek.hu/search/?q=marketing\", waiting until \"domcontentloaded\"\n",
+   "method": "render"
   },
   {
    "company": "Takeda",
@@ -2826,7 +2776,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 10.9
+   "secs": 10.8
   },
   {
    "company": "Tesco",
@@ -2837,7 +2787,7 @@
    "error": "",
    "method": "html",
    "requests": 12,
-   "secs": 18.7
+   "secs": 17.9
   },
   {
    "company": "Teva",
@@ -2848,18 +2798,18 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 8.8
+   "secs": 7.9
   },
   {
    "company": "Thermo Fisher Scientific",
    "slug": "thermo-fisher-scientific",
    "ats": "phenom",
    "status": "ok",
-   "count": 18,
+   "count": 15,
    "error": "",
    "method": "phenom",
    "requests": 360,
-   "secs": 275.7
+   "secs": 276.8
   },
   {
    "company": "thyssenkrupp Budapest",
@@ -2870,7 +2820,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 9.3
+   "secs": 8.7
   },
   {
    "company": "Toyota Central Europe",
@@ -2885,12 +2835,10 @@
    "company": "Tresorit",
    "slug": "tresorit",
    "ats": "render",
-   "status": "empty",
+   "status": "fail",
    "count": 0,
-   "error": "",
-   "method": "render",
-   "requests": 0,
-   "secs": 8.6
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://job.post.ch/search?company=tresorit&utm_source=Internet&locale=en_US&searchResultView=",
+   "method": "render"
   },
   {
    "company": "Turbine AI",
@@ -2923,7 +2871,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.7
+   "secs": 7.2
   },
   {
    "company": "Unilever Budapest Business Service Centre",
@@ -2934,7 +2882,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 7.3
+   "secs": 6.7
   },
   {
    "company": "Union Biztosító",
@@ -2945,7 +2893,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.3
+   "secs": 8.0
   },
   {
    "company": "UNIQA Biztosító",
@@ -2956,7 +2904,7 @@
    "error": "",
    "method": "render",
    "requests": 0,
-   "secs": 8.2
+   "secs": 8.1
   },
   {
    "company": "Veolia Energia Magyarország",
@@ -2967,7 +2915,7 @@
    "error": "",
    "method": "html",
    "requests": 1,
-   "secs": 2.1
+   "secs": 1.5
   },
   {
    "company": "Viatris",
@@ -2996,7 +2944,7 @@
    "error": "",
    "method": "render",
    "requests": 1,
-   "secs": 9.2
+   "secs": 7.0
   },
   {
    "company": "Vodafone Intelligent Solutions (VOIS) Budapest",
@@ -3007,7 +2955,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 15,
-   "secs": 14.6
+   "secs": 14.1
   },
   {
    "company": "Volánbusz",
@@ -3018,7 +2966,7 @@
    "error": "",
    "method": "html",
    "requests": 12,
-   "secs": 12.9
+   "secs": 11.2
   },
   {
    "company": "Wise",
@@ -3035,12 +2983,10 @@
    "company": "Wizz Air",
    "slug": "wizz-air",
    "ats": "successfactors",
-   "status": "ok",
-   "count": 37,
-   "error": "",
-   "method": "successfactors",
-   "requests": 13,
-   "secs": 12.0
+   "status": "fail",
+   "count": 0,
+   "error": "render: TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://careers.wizzair.com/search/?q=marketing&locationsearch=Budapest\", waiting until \"domco",
+   "method": "render"
   },
   {
    "company": "Wolt",
@@ -3051,7 +2997,7 @@
    "error": "",
    "method": "greenhouse",
    "requests": 1,
-   "secs": 0.7
+   "secs": 0.6
   },
   {
    "company": "Wolters Kluwer",
@@ -3071,7 +3017,7 @@
    "error": "",
    "method": "greenhouse",
    "requests": 1,
-   "secs": 0.7
+   "secs": 0.6
   },
   {
    "company": "Yettel",
@@ -3082,7 +3028,7 @@
    "error": "",
    "method": "successfactors",
    "requests": 12,
-   "secs": 12.0
+   "secs": 11.0
   }
  ]
 }
